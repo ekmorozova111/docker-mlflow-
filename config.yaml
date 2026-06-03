@@ -1,0 +1,28 @@
+mlflow:
+  experiment_name: yolo11s-guns
+  tracking_uri: ${oc.env:MLFLOW_TRACKING_URI,http://localhost:5000}
+
+training:
+  model: yolo11s.pt
+  data: data/gun_dataset2/data.yaml
+  epochs: 20
+  # поставила малый размер батча, а то падало обучение
+  batch: 4
+  project: runs
+  cache: false
+  imgsz: 640
+  optimizer: auto
+  lr0: 0.01
+  weight_decay: 0.0005
+  warmup_epochs: 3
+  mosaic: 1.0
+  mixup: 0.0
+  copy_paste: 0.0
+  device: "0"
+  workers: 0
+  save_period: -1
+  patience: 5
+  amp: true
+
+mlflow:
+  experiment_name: yolo11s-training

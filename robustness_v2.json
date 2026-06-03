@@ -1,0 +1,125 @@
+{
+  "per_image": {
+    "data\\gun_dataset2\\test\\images\\78_jpeg.rf.353cf44980b83a2bf5893c1843e7d5a9.jpg": {
+      "original": {
+        "num_detections": 0,
+        "avg_confidence": 0
+      },
+      "perturbations": {
+        "noise_0.05": {
+          "num_detections": 0,
+          "avg_confidence": 0,
+          "detection_delta": 0,
+          "confidence_delta": 0
+        },
+        "noise_0.1": {
+          "num_detections": 1,
+          "avg_confidence": 0.3925189971923828,
+          "detection_delta": 1,
+          "confidence_delta": 0.3925189971923828
+        },
+        "noise_0.2": {
+          "num_detections": 1,
+          "avg_confidence": 0.3874804675579071,
+          "detection_delta": 1,
+          "confidence_delta": 0.3874804675579071
+        },
+        "brightness_0.05": {
+          "num_detections": 0,
+          "avg_confidence": 0,
+          "detection_delta": 0,
+          "confidence_delta": 0
+        },
+        "brightness_0.1": {
+          "num_detections": 0,
+          "avg_confidence": 0,
+          "detection_delta": 0,
+          "confidence_delta": 0
+        },
+        "brightness_0.2": {
+          "num_detections": 0,
+          "avg_confidence": 0,
+          "detection_delta": 0,
+          "confidence_delta": 0
+        },
+        "contrast_0.05": {
+          "num_detections": 0,
+          "avg_confidence": 0,
+          "detection_delta": 0,
+          "confidence_delta": 0
+        },
+        "contrast_0.1": {
+          "num_detections": 0,
+          "avg_confidence": 0,
+          "detection_delta": 0,
+          "confidence_delta": 0
+        },
+        "contrast_0.2": {
+          "num_detections": 0,
+          "avg_confidence": 0,
+          "detection_delta": 0,
+          "confidence_delta": 0
+        },
+        "blur_0.05": {
+          "num_detections": 0,
+          "avg_confidence": 0,
+          "detection_delta": 0,
+          "confidence_delta": 0
+        },
+        "blur_0.1": {
+          "num_detections": 0,
+          "avg_confidence": 0,
+          "detection_delta": 0,
+          "confidence_delta": 0
+        },
+        "blur_0.2": {
+          "num_detections": 0,
+          "avg_confidence": 0,
+          "detection_delta": 0,
+          "confidence_delta": 0
+        },
+        "rotation_0.05": {
+          "num_detections": 0,
+          "avg_confidence": 0,
+          "detection_delta": 0,
+          "confidence_delta": 0
+        },
+        "rotation_0.1": {
+          "num_detections": 0,
+          "avg_confidence": 0,
+          "detection_delta": 0,
+          "confidence_delta": 0
+        },
+        "rotation_0.2": {
+          "num_detections": 0,
+          "avg_confidence": 0,
+          "detection_delta": 0,
+          "confidence_delta": 0
+        }
+      }
+    }
+  },
+  "summary": {
+    "total_images": 1,
+    "avg_stability": [
+      1.0,
+      0.0,
+      0.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0
+    ],
+    "most_sensitive_perturbation": null,
+    "mean_stability": 0.8666666666666667,
+    "std_stability": 0.3399346342395189
+  }
+}

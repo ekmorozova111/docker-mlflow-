@@ -1,0 +1,224 @@
+{
+  "candidate_model": "runs\\mlops\\gun-detector-v1\\weights\\best.pt",
+  "baseline_model": "baseline\\baseline.pt",
+  "dataset": "C:\\Users\\Morozov's family\\PycharmProjects\\docker-mlflow\\docker-mlflow\\data\\gun_dataset2\\data.yaml",
+  "split": "test",
+  "candidate_analysis": {
+    "total_images": 135,
+    "analyzed": 30,
+    "error_summary": {
+      "false_negative": 7,
+      "low_confidence": 13
+    },
+    "samples": {
+      "false_negative": [
+        "C:\\Users\\Morozov's family\\PycharmProjects\\docker-mlflow\\docker-mlflow\\data\\gun_dataset2\\test\\images\\116_jpeg.rf.94af744352848bfe84bc869fa33e1dab.jpg",
+        "C:\\Users\\Morozov's family\\PycharmProjects\\docker-mlflow\\docker-mlflow\\data\\gun_dataset2\\test\\images\\418_jpg.rf.7987be1ce81a2830f35466ba4ef23c86.jpg",
+        "C:\\Users\\Morozov's family\\PycharmProjects\\docker-mlflow\\docker-mlflow\\data\\gun_dataset2\\test\\images\\470_jpg.rf.eff2ea4d7159b7659dbb747123b7c0e9.jpg",
+        "C:\\Users\\Morozov's family\\PycharmProjects\\docker-mlflow\\docker-mlflow\\data\\gun_dataset2\\test\\images\\616_jpg.rf.238dd27cb3d4cbedcef71a0be245e4b9.jpg",
+        "C:\\Users\\Morozov's family\\PycharmProjects\\docker-mlflow\\docker-mlflow\\data\\gun_dataset2\\test\\images\\677_jpg.rf.9d1e33c038a3ffecd08c4ac430f6d095.jpg"
+      ],
+      "low_confidence": [
+        {
+          "image": "C:\\Users\\Morozov's family\\PycharmProjects\\docker-mlflow\\docker-mlflow\\data\\gun_dataset2\\test\\images\\381_jpg.rf.8d688f559d00ffafdb3868460cefb520.jpg",
+          "class": "Handgun",
+          "confidence": 0.2968013286590576,
+          "bbox": [
+            16.02611541748047,
+            347.74322509765625,
+            98.26443481445312,
+            427.40350341796875
+          ]
+        },
+        {
+          "image": "C:\\Users\\Morozov's family\\PycharmProjects\\docker-mlflow\\docker-mlflow\\data\\gun_dataset2\\test\\images\\568_jpg.rf.f7c794c1b45057d33e0965ae71dafdee.jpg",
+          "class": "Handgun",
+          "confidence": 0.2815083861351013,
+          "bbox": [
+            163.78721618652344,
+            237.73594665527344,
+            242.7720489501953,
+            327.8011474609375
+          ]
+        },
+        {
+          "image": "C:\\Users\\Morozov's family\\PycharmProjects\\docker-mlflow\\docker-mlflow\\data\\gun_dataset2\\test\\images\\armas-298-_jpg.rf.4943554c8862df19ce1c39b328d0b6a9.jpg",
+          "class": "Handgun",
+          "confidence": 0.4150822162628174,
+          "bbox": [
+            291.7196960449219,
+            188.03683471679688,
+            354.0075988769531,
+            252.89013671875
+          ]
+        },
+        {
+          "image": "C:\\Users\\Morozov's family\\PycharmProjects\\docker-mlflow\\docker-mlflow\\data\\gun_dataset2\\test\\images\\armas-298-_jpg.rf.4943554c8862df19ce1c39b328d0b6a9.jpg",
+          "class": "Handgun",
+          "confidence": 0.3797716200351715,
+          "bbox": [
+            43.32295227050781,
+            340.6629638671875,
+            177.7190704345703,
+            490.931640625
+          ]
+        },
+        {
+          "image": "C:\\Users\\Morozov's family\\PycharmProjects\\docker-mlflow\\docker-mlflow\\data\\gun_dataset2\\test\\images\\armas-313-_jpg.rf.48a21c1504de825bb9adf1c87afa3fc0.jpg",
+          "class": "Handgun",
+          "confidence": 0.4672394096851349,
+          "bbox": [
+            109.85092163085938,
+            171.7237548828125,
+            437.2801818847656,
+            373.20159912109375
+          ]
+        }
+      ]
+    },
+    "split_directory": "C:\\Users\\Morozov's family\\PycharmProjects\\docker-mlflow\\docker-mlflow\\data\\gun_dataset2\\test\\images"
+  },
+  "baseline_analysis": {
+    "total_images": 135,
+    "analyzed": 30,
+    "error_summary": {
+      "low_confidence": 15,
+      "false_negative": 3
+    },
+    "samples": {
+      "low_confidence": [
+        {
+          "image": "C:\\Users\\Morozov's family\\PycharmProjects\\docker-mlflow\\docker-mlflow\\data\\gun_dataset2\\test\\images\\116_jpeg.rf.94af744352848bfe84bc869fa33e1dab.jpg",
+          "class": "Handgun",
+          "confidence": 0.4720999598503113,
+          "bbox": [
+            253.76824951171875,
+            282.265625,
+            408.5286865234375,
+            532.4802856445312
+          ]
+        },
+        {
+          "image": "C:\\Users\\Morozov's family\\PycharmProjects\\docker-mlflow\\docker-mlflow\\data\\gun_dataset2\\test\\images\\418_jpg.rf.7987be1ce81a2830f35466ba4ef23c86.jpg",
+          "class": "Handgun",
+          "confidence": 0.41491690278053284,
+          "bbox": [
+            327.31317138671875,
+            201.40164184570312,
+            357.96527099609375,
+            234.48089599609375
+          ]
+        },
+        {
+          "image": "C:\\Users\\Morozov's family\\PycharmProjects\\docker-mlflow\\docker-mlflow\\data\\gun_dataset2\\test\\images\\470_jpg.rf.eff2ea4d7159b7659dbb747123b7c0e9.jpg",
+          "class": "Handgun",
+          "confidence": 0.3907914161682129,
+          "bbox": [
+            185.2059326171875,
+            191.24978637695312,
+            301.74957275390625,
+            264.81964111328125
+          ]
+        },
+        {
+          "image": "C:\\Users\\Morozov's family\\PycharmProjects\\docker-mlflow\\docker-mlflow\\data\\gun_dataset2\\test\\images\\616_jpg.rf.238dd27cb3d4cbedcef71a0be245e4b9.jpg",
+          "class": "Rifle",
+          "confidence": 0.3682946264743805,
+          "bbox": [
+            73.64807891845703,
+            95.37139892578125,
+            208.0579833984375,
+            286.5745849609375
+          ]
+        },
+        {
+          "image": "C:\\Users\\Morozov's family\\PycharmProjects\\docker-mlflow\\docker-mlflow\\data\\gun_dataset2\\test\\images\\677_jpg.rf.9d1e33c038a3ffecd08c4ac430f6d095.jpg",
+          "class": "Handgun",
+          "confidence": 0.39486581087112427,
+          "bbox": [
+            108.44024658203125,
+            385.5812072753906,
+            183.07803344726562,
+            449.7608337402344
+          ]
+        }
+      ],
+      "false_negative": [
+        "C:\\Users\\Morozov's family\\PycharmProjects\\docker-mlflow\\docker-mlflow\\data\\gun_dataset2\\test\\images\\78_jpeg.rf.353cf44980b83a2bf5893c1843e7d5a9.jpg",
+        "C:\\Users\\Morozov's family\\PycharmProjects\\docker-mlflow\\docker-mlflow\\data\\gun_dataset2\\test\\images\\armas-333-_jpg.rf.d22774a2fcce68a78097e85298f04771.jpg",
+        "C:\\Users\\Morozov's family\\PycharmProjects\\docker-mlflow\\docker-mlflow\\data\\gun_dataset2\\test\\images\\armas-50-_jpg.rf.8e2bac10414cecaf191284267819d529.jpg"
+      ]
+    },
+    "split_directory": "C:\\Users\\Morozov's family\\PycharmProjects\\docker-mlflow\\docker-mlflow\\data\\gun_dataset2\\test\\images"
+  },
+  "error_comparison": {
+    "low_confidence": {
+      "candidate": 13,
+      "baseline": 15,
+      "delta": -2
+    },
+    "false_negative": {
+      "candidate": 7,
+      "baseline": 3,
+      "delta": 4
+    }
+  },
+  "metric_comparison": [
+    {
+      "metric": "mAP50",
+      "baseline": 0.78,
+      "candidate": 0.82,
+      "delta": 0.039999999999999925,
+      "pct_change": 5.128205128205118,
+      "improved": true
+    },
+    {
+      "metric": "mAP50-95",
+      "baseline": 0.0,
+      "candidate": 0.0,
+      "delta": 0.0,
+      "pct_change": 0.0,
+      "improved": false
+    },
+    {
+      "metric": "precision",
+      "baseline": 0.76,
+      "candidate": 0.79,
+      "delta": 0.030000000000000027,
+      "pct_change": 3.947368421052635,
+      "improved": true
+    },
+    {
+      "metric": "recall",
+      "baseline": 0.72,
+      "candidate": 0.75,
+      "delta": 0.030000000000000027,
+      "pct_change": 4.1666666666666705,
+      "improved": true
+    }
+  ],
+  "summary": {
+    "overall_improvement": true,
+    "key_gains": [
+      "mAP50"
+    ],
+    "areas_for_improvement": [],
+    "error_reduction": true
+  }
+}
+
+
+📋 Error Analysis Summary
+INFO:    Images: 30/135
+INFO:    Split dir: C:\Users\Morozov's family\PycharmProjects\docker-mlflow\docker-mlflow\data\gun_dataset2\test\images
+INFO:    Error categories:
+INFO:      📈 false_negative: 7 (baseline: 3, Δ: +4)
+INFO:      📉 low_confidence: 13 (baseline: 15, Δ: -2)
+INFO:
+📈 Metric Comparison
+INFO:
+   metric  baseline  candidate  delta  pct_change  improved
+    mAP50      0.78       0.82   0.04    5.128205      True
+ mAP50-95      0.00       0.00   0.00    0.000000     False
+precision      0.76       0.79   0.03    3.947368      True
+   recall      0.72       0.75   0.03    4.166667      True

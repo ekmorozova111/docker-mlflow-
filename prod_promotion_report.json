@@ -1,0 +1,30 @@
+{
+  "timestamp": "2026-06-01T14:18:46.143670",
+  "model": "runs/mlops/gun-detector-v1/weights/best.pt",
+  "model_name": "yolo11s-gun-detector",
+  "version": "6",
+  "test_image": "data\\gun_dataset2\\test\\images\\armas-28-_jpg.rf.cd93cb2b996eda5bd368cbca5fcc300a.jpg",
+  "prediction": {
+    "image": "data\\gun_dataset2\\test\\images\\armas-28-_jpg.rf.cd93cb2b996eda5bd368cbca5fcc300a.jpg",
+    "detections": 1,
+    "predictions": [
+      {
+        "class_id": 0,
+        "class_name": "Handgun",
+        "confidence": 0.646997332572937,
+        "bbox": [
+          71.82498168945312,
+          125.2646484375,
+          502.2040710449219,
+          559.1620483398438
+        ],
+        "center": [
+          287.0145263671875,
+          342.2133483886719
+        ]
+      }
+    ],
+    "status": "success"
+  },
+  "deployment_ready": true
+}

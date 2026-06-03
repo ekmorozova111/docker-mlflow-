@@ -1,0 +1,32 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+dist/
+build/
+.venv/
+venv/
+
+# MLflow & Artifacts
+mlruns/
+mlartifacts/
+*.db
+
+# Data (keep structure, ignore content)
+data/*/!*.gitkeep
+containers-data/*/!*.gitkeep
+
+# Environment
+.env.local
+
+# IDE
+.vscode/
+.idea/
+*.swp
+
+# OS
+.DS_Store
+Thumbs.db
+
+# UV
+.uv/
